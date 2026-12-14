@@ -5,8 +5,8 @@
         "metro": { "component": "AnalogControl", "pin": 15 },
         "speed": { "component": "AnalogControl", "pin": 16 },
         "window": { "component": "AnalogControl", "pin": 17 },
-        "offset1": { "component": "AnalogControl", "pin": 18 },
-        "offset2": { "component": "AnalogControl", "pin": 19 },
+        "offsetl": { "component": "AnalogControl", "pin": 18 },
+        "offsetr": { "component": "AnalogControl", "pin": 19 },
         "rand": { "component": "Switch", "pin": 20 }
     }
 }
